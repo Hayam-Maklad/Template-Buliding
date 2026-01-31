@@ -1,0 +1,288 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+/* navbar & home */
+.container {
+  width: 90%;
+  margin: auto;
+}
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  background: #fefeff;
+  padding: 18px 25px;
+  border-radius: 70px;
+
+  margin: 0 60px 0 30px;
+}
+
+nav {
+  display: flex;
+  gap: 40px;
+  align-items: center;
+  background: #fafafa;
+  padding: 20px 16px;
+  margin-top: 20px;
+  border-radius: 70px;
+}
+nav a:nth-child(1) {
+  margin-right: 50px;
+}
+a {
+  text-decoration: none;
+  color: #1e1e1e;
+}
+li {
+  list-style: none;
+}
+
+header button {
+  background: transparent;
+  padding: 15px;
+  border-radius: 40px;
+  border: 2px solid #bebebe;
+}
+.home {
+  background: linear-gradient(to right, #c1dee8, #fbd9b9);
+  border-radius: 15px;
+  padding-left: 50px;
+  display: flex;
+  justify-content: space-between;
+  margin-top: 22px;
+  align-items: center;
+}
+.home h1 {
+  font-size: 16px;
+  font-weight: 200;
+}
+.home h2 {
+  font-size: 67px;
+  margin-bottom: 10px;
+}
+.home p {
+  width: 63%;
+}
+.input-email {
+  margin-top: 2rem;
+}
+.input-email input {
+  border: none;
+  border-radius: 21px;
+  padding: 15px 130px 14px 15px;
+}
+.input-email button {
+  position: relative;
+  padding: 14px 20px;
+  border: none;
+  border-radius: 21px;
+  background-color: #1f1f1f;
+  color: #fefeff;
+  left: -30px;
+}
+
+
+/* screen 2 */
+.texts,.projects {
+  padding: 60px 5%;
+}
+.texts span {
+  display: block;
+  text-align: center;
+  margin-bottom: 10px;
+  font-size: 14px;
+}
+.texts h1 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+.text {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+.textt {
+  width: 100%;
+
+  padding: 30px 20px;
+}
+.text img {
+  width: 60px;
+  margin-bottom: 20px;
+}
+
+.textt h2 {
+  font-size: 22px;
+  margin-bottom: 15px;
+}
+
+.textt p {
+  font-size: 13px;
+  color: #000000;
+}
+
+/* screen 3 */
+
+.projects h1,span {
+  text-align: start;
+}
+.projects span {
+  display: block;
+  margin-bottom: 10px;
+  font-size: 14px;
+}
+.cards {
+  display: flex;
+  gap: 30px;
+  margin-top: 40px;
+}
+
+.card {
+  background: white;
+  padding: 20px;
+  width: 100%;
+  border-radius: 20px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.08);
+}
+
+.card h2 {
+  font-size: 20px;
+  margin-bottom: 10px;
+  color: #333;
+  width: 100%;
+}
+.card .rec {
+  width: 100%;
+  border-radius: 15px;
+  margin-bottom: 20px;
+}
+
+.card p {
+  font-size: 13px;
+  width: 100%;
+  margin-bottom: 15px;
+}
+
+.cards .card > img {
+  height: 250px;
+}
+.rate {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+}
+.rate span {
+  font-size: 13px;
+}
+
+/* screen 4 */
+
+.container3 {
+  margin-top: 1rem;
+  padding: 0 5rem;
+  height: 100vh;
+}
+.container3 h1 {
+  
+  text-align: center;
+}
+.container3 .row {
+  margin-top: 2rem;
+  display: flex;
+   align-items: center;
+  justify-content: center;
+  gap: 1.5rem;
+}
+
+.container3 .row .left p {
+  margin: 1.5rem 0 2rem;
+  line-height: 1.5;
+  width: 50%;
+}
+.book,.read{
+  padding: 0.8rem 1.7rem;
+  border-radius: 30px;
+  border: none;
+  cursor: pointer;
+}
+.book {
+
+  color: white;
+  background-color: black;
+  margin-right: 1.5rem;
+
+}
+.read {
+  background-color: transparent;
+  border: 1px solid rgb(0, 0, 0, 0.4);
+ 
+}
+
+.row .items {
+  margin: 5rem 0 0;
+  display: flex;
+  gap: 5rem;
+}
+.row .items .item h1 {
+  font-size: 3rem;
+}
+.container3 img {
+  max-width: 550px;
+  max-height: 500px;
+}
+
+
+.sub h1 {
+  margin-bottom: 15px;
+  font-style: regular;
+}
+.sub {
+  
+  width: 1380px;
+  height: 457px;
+  margin: auto;
+  background: linear-gradient(90deg, #c1dee8 0%, #fbd9b9 100%);
+  border-radius: 10px;
+}
+.row-footer {
+  display: flex;
+  justify-content: space-between;
+  padding: 0 2rem;
+}
+.row-footer .content {
+  margin-top: 4.5rem;
+}
+.row-footer .content p {
+  font-size: 20px;
+  margin: 2rem 0;
+  line-height: 1.7rem;
+}
+.row-footer .content h1 {
+  font-size: 50px;
+}
+.but:hover {
+  background: #333;
+}
+.btn {
+  padding: 15px 25px;
+  border-radius: 30px;
+  background-color: black;
+  color: wheat;
+position: relative;
+  right: 50px;
+}
+.input {
+  width: 65%;
+  padding: 17px 45px;
+  border-radius: 25px;
+  border: none;
+  outline: none;
+}
+
+.photo {
+  top: -22px;
+  width: 580px;
+}
